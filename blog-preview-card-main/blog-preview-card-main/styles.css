@@ -1,6 +1,43 @@
-.attribution { 
-    font-size: 0.6875rem; text-align: center; 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-.attribution a { 
-        color: hsl(228, 45%, 44%); 
+html {
+  font-size: 62.5%;
+}
+body{
+    background-color: hsl(47, 88%, 63%);
+    font-size: 1.15rem;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    background-color: white;
+    border: 0.15rem solid black;
+    border-radius: 1.95rem;
+    padding: 1.5rem;
+}
+section img {
+  height: 20rem;
+  width: 20rem;
+}
+section h1{
+    font-size: 1.9rem;
+}
+section b{
+    background-color: hsl(47, 88%, 63%);
+    padding: 0.6rem 0.3rem;
+    border-radius: 0.6rem;
+}
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
 }
