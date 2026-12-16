@@ -20,23 +20,35 @@ main{
     background-color: white;
     border: 0.15rem solid black;
     border-radius: 1.95rem;
-    padding: 1.5rem;
+    padding: 1rem;    
 }
+
 section img {
-  height: 20rem;
-  width: 20rem;
+  height: 24rem;
+  width: 24rem;
 }
 section h1{
     font-size: 1.9rem;
 }
-section b{
+section .learning{
     background-color: hsl(47, 88%, 63%);
     padding: 0.6rem 0.3rem;
     border-radius: 0.6rem;
 }
+.text div
+{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+section div img{
+    height: 2rem;
+    width: 2rem;
+}
 .attribution {
   font-size: 0.6875rem;
   text-align: center;
+  margin-top: 1rem;
 }
 .attribution a {
   color: hsl(228, 45%, 44%);
