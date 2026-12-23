@@ -22,10 +22,12 @@ main{
     border-radius: 1.95rem;
     padding: 1rem;    
 }
-
-section img {
-  height: 24rem;
-  width: 24rem;
+section .image img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 22.5rem;
+  width: 22.5rem;
 }
 section h1{
     font-size: 1.9rem;
